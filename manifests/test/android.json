@@ -3,13 +3,13 @@
   "target": "test",
   "platform": "android",
   "channel": "stable",
-  "version": "1.1.23",
-  "versionCode": 23,
-  "fileName": "SignTempo-Player-1.1.23-universal.apk",
-  "fileSize": 648892,
-  "sha256": "e06db97575500a9ff262651e045f7b06e3541da6499d637a4033132ef4a7979b",
-  "staticUrl": "https://github.com/SignTempo/player-releases/releases/download/player-test-android-v1.1.23/SignTempo-Player-1.1.23-universal.apk",
+  "version": "1.1.25",
+  "versionCode": 25,
+  "fileName": "SignTempo-Player-1.1.25-universal.apk",
+  "fileSize": 778450,
+  "sha256": "a5b8bf82b26cd51a63fa915fbc81fba52b21e47d8ad1f0605762d3184e3e51b7",
+  "staticUrl": "https://github.com/SignTempo/player-releases/releases/download/player-test-android-v1.1.25/SignTempo-Player-1.1.25-universal.apk",
   "sourceRepository": "SignTempo/euroscreen-artistry",
-  "sourceSha": "ba5d340fef648e607fd3133e469e1c98c17bccad",
-  "publishedAt": "2026-12-01T14:22:27.999Z"
+  "sourceSha": "58fa09b56d7af14af3a9fd04b37447571aceb060",
+  "publishedAt": "2026-12-01T15:38:43.261Z"
 }
