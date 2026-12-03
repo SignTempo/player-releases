@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "target": "live",
+  "platform": "webos",
+  "channel": "stable",
+  "version": "1.2.2",
+  "fileName": "com.signtempo.player_1.2.2_all.ipk",
+  "fileSize": 24228,
+  "sha256": "956a7d101240b1f00cbf7062769d22ed3bb40730b645e006843c144645bf5137",
+  "staticUrl": "https://github.com/SignTempo/player-releases/releases/download/player-live-webos-v1.2.2/com.signtempo.player_1.2.2_all.ipk",
+  "sourceRepository": "SignTempo/euroscreen-artistry",
+  "sourceSha": "484e99757db2e9cb315e7225ed7ba6488933e45c",
+  "testSha256": "4ceeb5d6fc2ac4f07c377162c5c6cea5a9143e4d0a7811fe915061678b32389d",
+  "publishedAt": "2026-12-03T11:49:07.544Z"
+}
