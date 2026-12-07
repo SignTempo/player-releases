@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "target": "test",
+  "platform": "tizen",
+  "channel": "stable",
+  "version": "1.0.6",
+  "fileName": "SignTempoPlayer-1.0.6.wgt",
+  "fileSize": 95071,
+  "sha256": "2badd9a1a63ad35e73422b97ddbbc203f6a47ed247c55b11a3b1e54efd7fbc6d",
+  "staticUrl": "https://github.com/SignTempo/player-releases/releases/download/player-test-tizen-v1.0.6/SignTempoPlayer-1.0.6.wgt",
+  "installer": {
+    "wgtFileName": "SignTempoPlayer-1.0.6.wgt",
+    "applicationId": "SignTempo1.Player",
+    "packageId": "SignTempo1",
+    "ssspVersion": 10006,
+    "ssspSizeKb": 93,
+    "widgetName": "SignTempoPlayer-1.0.6",
+    "ssspConfigUrl": "https://github.com/SignTempo/player-releases/releases/download/player-test-tizen-v1.0.6/sssp_config.xml",
+    "ssspConfigSha256": "8f250a344dbf532d15b96de6d34078dc6bbef6ff6bb015952c70fc2b10cfc49c",
+    "ssspConfigSize": 171
+  },
+  "sourceRepository": "SignTempo/euroscreen-artistry",
+  "sourceSha": "a2af49e4e83f9c2de6375030eb1f571c6bbb547e",
+  "publishedAt": "2026-12-07T13:13:16.576Z"
+}
