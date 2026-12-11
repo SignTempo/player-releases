@@ -3,13 +3,13 @@
   "target": "live",
   "platform": "windows",
   "channel": "stable",
-  "version": "1.4.22",
-  "fileName": "SignTempo-Player-Windows-x64-v1.4.22.zip",
-  "fileSize": 119001276,
-  "sha256": "5df9e76614c0d8d318d396ef258b1c89adf102cef575835b0bcf74636c839d18",
-  "staticUrl": "https://github.com/SignTempo/player-releases/releases/download/player-live-windows-v1.4.22/SignTempo-Player-Windows-x64-v1.4.22.zip",
+  "version": "1.4.26",
+  "fileName": "SignTempo-Player-Windows-x64-v1.4.26.zip",
+  "fileSize": 119002167,
+  "sha256": "7cbe8e79f4ad7adc99e9909a1907676809cfb2e2a02137b8bba2c8e79a81c60d",
+  "staticUrl": "https://github.com/SignTempo/player-releases/releases/download/player-live-windows-v1.4.26/SignTempo-Player-Windows-x64-v1.4.26.zip",
   "sourceRepository": "SignTempo/euroscreen-artistry",
-  "sourceSha": "d46859c32f4f34f49770a636620a565f5dbf7d67",
-  "testSha256": "dc86161d27bcb9ede23790ac34fea0f7cccadfa49aab58813c266a4f9f8ebccf",
-  "publishedAt": "2026-12-10T12:41:44.606Z"
+  "sourceSha": "2f28fb9f71d26a038c446e61046d76c3d2d67518",
+  "testSha256": "ed59d4926ef319657818ce7c75538f0ae73b154747139857f42455ab2218e06a",
+  "publishedAt": "2026-12-11T14:06:07.507Z"
 }
