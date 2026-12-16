@@ -3,14 +3,14 @@
   "target": "live",
   "platform": "android",
   "channel": "stable",
-  "version": "1.1.42",
-  "versionCode": 41,
-  "fileName": "SignTempo-Player-1.1.42-universal.apk",
+  "version": "1.1.43",
+  "versionCode": 42,
+  "fileName": "SignTempo-Player-1.1.43-universal.apk",
   "fileSize": 835622,
-  "sha256": "e6f20a0148f4e7e988667e6d91a67af55f1fbcf6804d7015ee1000aada9037ca",
-  "staticUrl": "https://github.com/SignTempo/player-releases/releases/download/player-live-android-v1.1.42/SignTempo-Player-1.1.42-universal.apk",
+  "sha256": "ab532eff99b4372dbc8b2fd0806d064f27fbe01e67900f6d7bd5c4ad829978ff",
+  "staticUrl": "https://github.com/SignTempo/player-releases/releases/download/player-live-android-v1.1.43/SignTempo-Player-1.1.43-universal.apk",
   "sourceRepository": "SignTempo/euroscreen-artistry",
-  "sourceSha": "005537b8f2ca33231cc3f680049dc0a8f7e54601",
-  "testSha256": "c6aa97a948d62b17c44fc28a005a37481bb97029705ab0d4661a06cba2d91b0a",
-  "publishedAt": "2026-12-15T11:03:35.926Z"
+  "sourceSha": "7861a1fe5c9e7b718ed0318cc1ae47a7348ee10a",
+  "testSha256": "43ff47c43563238e9c2a7983f64182314c486bdcf37753d6851022746ead73be",
+  "publishedAt": "2026-12-15T12:58:40.894Z"
 }
