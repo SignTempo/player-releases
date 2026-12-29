@@ -3,12 +3,12 @@
   "target": "test",
   "platform": "webos",
   "channel": "stable",
-  "version": "1.2.6",
-  "fileName": "com.signtempo.player_1.2.6_all.ipk",
-  "fileSize": 35274,
-  "sha256": "c3604f43245fb2200190aaf12adcbd9d809322f9448ebe85ae2692cb32e47a67",
-  "staticUrl": "https://github.com/SignTempo/player-releases/releases/download/player-test-webos-v1.2.6/com.signtempo.player_1.2.6_all.ipk",
+  "version": "1.2.8",
+  "fileName": "com.signtempo.player_1.2.8_all.ipk",
+  "fileSize": 40240,
+  "sha256": "bcc0479907108b54306df8d7392bd3268e89be317bd08f1bd57e3b32acfd365c",
+  "staticUrl": "https://github.com/SignTempo/player-releases/releases/download/player-test-webos-v1.2.8/com.signtempo.player_1.2.8_all.ipk",
   "sourceRepository": "SignTempo/euroscreen-artistry",
-  "sourceSha": "95c90f2d79e8061d49f27897344361b25b8052fb",
-  "publishedAt": "2026-12-18T09:20:23.937Z"
+  "sourceSha": "febeb995505fbc9726eed784d9dad256e052f2aa",
+  "publishedAt": "2026-12-29T07:44:19.849Z"
 }
